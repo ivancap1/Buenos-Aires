@@ -1,0 +1,27 @@
+; Vivir su vida (Buenos Aires) · Corte de migración para PC
+config_version=5
+
+[application]
+config/name="Vivir su vida (Buenos Aires) · Bollini"
+config/version="0.4.0"
+run/main_scene="res://inicio.tscn"
+config/features=PackedStringArray("4.8", "GL Compatibility")
+boot_splash/bg_color=Color(0.032, 0.044, 0.047, 1)
+boot_splash/show_image=false
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/vsync/vsync_mode=1
+
+[physics]
+common/physics_ticks_per_second=60
+3d/physics_engine="GodotPhysics3D"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/anisotropic_filtering_level=3
+anti_aliasing/quality/msaa_2d=1
